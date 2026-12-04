@@ -1,0 +1,30 @@
+{
+ "M1:rail": {
+  "total": 210,
+  "pct_all_lines": 0.1403,
+  "line4_cost": 46,
+  "line4_pct": 0.0786,
+  "line4_best": "Midlunga > Largs > Islington > Adelaide > Bowden > Ovingham > Adelaide > Islington > Abattoirs > [Q] > Cavan"
+ },
+ "M1:rail+quarantine": {
+  "total": 214,
+  "pct_all_lines": 0.1353,
+  "line4_cost": 50,
+  "line4_pct": 0.0806,
+  "line4_best": "Midlunga > Largs > Islington > Adelaide > Bowden > Ovingham > Adelaide > Islington > Alberton > Quarantine Station > Commercial Rd"
+ },
+ "M2:rail": {
+  "total": 222,
+  "pct_all_lines": 0.091,
+  "line4_cost": 47,
+  "line4_pct": 0.038,
+  "line4_best": "Midlunga > Largs > Islington > Adelaide > Bowden > Ovingham > Adelaide > Islington > Adelaide > [Q] > Croydon"
+ },
+ "M2:rail+quarantine": {
+  "total": 230,
+  "pct_all_lines": 0.1063,
+  "line4_cost": 55,
+  "line4_pct": 0.0593,
+  "line4_best": "Midlunga > Largs > Islington > Adelaide > Bowden > Ovingham > Adelaide > Islington > Adelaide > Quarantine Station > Commercial Rd"
+ }
+}
