@@ -128,3 +128,9 @@ Initial framework treated the candidate pool as South Australian railway station
 by the multimodal reframe and then by the residential locality reframe. Retained here for the
 record.
 
+
+## 2026-12-04
+- Within-hand glyph comparison of disputed letters (`src/glyph_comparison.py`). New N reading for the first glyph of line 3; S at the end of line 4 disfavoured; G before AB favoured.
+- Pre-registered route controls (`src/route_controls.py`): English-initial corpora and simulated searchers. A clean rail record is disfavoured; the code is about as route-like as English.
+- Target-focus test, quarantine (Q) network variant, and a search-behaviour review.
+- `site/`: a static rebuild of wrgoababd.co.uk captured from the live site, with the new research page, for Cloudflare Workers.

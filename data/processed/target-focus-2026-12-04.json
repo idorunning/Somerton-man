@@ -1,0 +1,78 @@
+{
+ "bay_set": [
+  "Ascot Park",
+  "Brighton",
+  "Glenelg",
+  "Hove",
+  "Marino",
+  "Oaklands",
+  "Seacliff",
+  "South Brighton"
+ ],
+ "readings": {
+  "W/W/C/G": 0.0,
+  "W/W/C/C": 0.0,
+  "W/W/S/G": 0.0,
+  "W/W/S/C": 0.0,
+  "W/M/C/G": 0.0,
+  "W/M/C/C": 0.0,
+  "W/M/S/G": 0.0,
+  "W/M/S/C": 0.0,
+  "W/N/C/G": 0.0,
+  "W/N/C/C": 0.0,
+  "W/N/S/G": 0.0,
+  "W/N/S/C": 0.0,
+  "M/W/C/G": 0.0,
+  "M/W/C/C": 0.0,
+  "M/W/S/G": 0.0,
+  "M/W/S/C": 0.0,
+  "M/M/C/G": 0.0,
+  "M/M/C/C": 0.0,
+  "M/M/S/G": 0.0,
+  "M/M/S/C": 0.0,
+  "M/N/C/G": 0.0,
+  "M/N/C/C": 0.0,
+  "M/N/S/G": 0.0,
+  "M/N/S/C": 0.0
+ },
+ "controls": {
+  "within_line_shuffle": {
+   "n": 1000,
+   "mean": 0.032,
+   "median": 0.0233,
+   "share_at_or_above_code": 1.0
+  },
+  "C1:advertiser-1948-09-15-classifieds": {
+   "n": 200,
+   "mean": 0.0366,
+   "median": 0.0
+  },
+  "C1:advertiser-1948-49-news": {
+   "n": 126,
+   "mean": 0.0246,
+   "median": 0.0
+  },
+  "C1:rubaiyat-fitzgerald-5th": {
+   "n": 200,
+   "mean": 0.0503,
+   "median": 0.025
+  },
+  "C1:wikipedia-somerton-man-2026-12-04": {
+   "n": 200,
+   "mean": 0.0426,
+   "median": 0.0
+  },
+  "searcher_focus_0.0": {
+   "n": 300,
+   "mean": 0.0329,
+   "median": 0.0227,
+   "share_at_or_below_code": 0.4067
+  },
+  "searcher_focus_0.7": {
+   "n": 300,
+   "mean": 0.1863,
+   "median": 0.1818,
+   "share_at_or_below_code": 0.0833
+  }
+ }
+}

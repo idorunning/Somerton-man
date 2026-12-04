@@ -1,0 +1,230 @@
+{
+  "source": "1938-context SAR metropolitan inset recovered from Somerton-route-review.html (review 5 September 2026)",
+  "limits": "Selected branch endpoints only; no full network, map coordinates, journey dates, frequencies or train schedules inferred. Route choices were made after inspecting the code.",
+  "corridors": {
+    "Adelaide\u2013Brighton": [
+      "Adelaide",
+      "Mile End",
+      "Keswick",
+      "Goodwood",
+      "Clarence Park",
+      "Edwardstown",
+      "Emerson",
+      "Woodlands Park",
+      "Ascot Park",
+      "Oaklands",
+      "Hove",
+      "Brighton"
+    ],
+    "Adelaide\u2013Islington": [
+      "Adelaide",
+      "North Adelaide",
+      "Ovingham",
+      "Dudley Park",
+      "Islington"
+    ],
+    "Adelaide\u2013Cheltenham": [
+      "Adelaide",
+      "Bowden",
+      "Croydon",
+      "West Croydon",
+      "Kilkenny",
+      "Woodville",
+      "Cheltenham"
+    ],
+    "Goodwood\u2013Belair": [
+      "Goodwood",
+      "Mitcham",
+      "Blackwood",
+      "Belair"
+    ]
+  },
+  "candidates": [
+    {
+      "initials": "ABAB",
+      "selected_stops": [
+        "Adelaide",
+        "Brighton",
+        "Adelaide",
+        "Brighton"
+      ],
+      "legs": [
+        [
+          "Adelaide",
+          "Mile End",
+          "Keswick",
+          "Goodwood",
+          "Clarence Park",
+          "Edwardstown",
+          "Emerson",
+          "Woodlands Park",
+          "Ascot Park",
+          "Oaklands",
+          "Hove",
+          "Brighton"
+        ],
+        [
+          "Brighton",
+          "Hove",
+          "Oaklands",
+          "Ascot Park",
+          "Woodlands Park",
+          "Emerson",
+          "Edwardstown",
+          "Clarence Park",
+          "Goodwood",
+          "Keswick",
+          "Mile End",
+          "Adelaide"
+        ],
+        [
+          "Adelaide",
+          "Mile End",
+          "Keswick",
+          "Goodwood",
+          "Clarence Park",
+          "Edwardstown",
+          "Emerson",
+          "Woodlands Park",
+          "Ascot Park",
+          "Oaklands",
+          "Hove",
+          "Brighton"
+        ]
+      ],
+      "status": "map-topology candidate; dated passenger services not checked"
+    },
+    {
+      "initials": "ABAB",
+      "selected_stops": [
+        "Adelaide",
+        "Belair",
+        "Adelaide",
+        "Belair"
+      ],
+      "legs": [
+        [
+          "Adelaide",
+          "Mile End",
+          "Keswick",
+          "Goodwood",
+          "Mitcham",
+          "Blackwood",
+          "Belair"
+        ],
+        [
+          "Belair",
+          "Blackwood",
+          "Mitcham",
+          "Goodwood",
+          "Keswick",
+          "Mile End",
+          "Adelaide"
+        ],
+        [
+          "Adelaide",
+          "Mile End",
+          "Keswick",
+          "Goodwood",
+          "Mitcham",
+          "Blackwood",
+          "Belair"
+        ]
+      ],
+      "status": "map-topology candidate; dated passenger services not checked"
+    },
+    {
+      "initials": "ABOAIA",
+      "selected_stops": [
+        "Adelaide",
+        "Brighton",
+        "Oaklands",
+        "Adelaide",
+        "Islington",
+        "Adelaide"
+      ],
+      "legs": [
+        [
+          "Adelaide",
+          "Mile End",
+          "Keswick",
+          "Goodwood",
+          "Clarence Park",
+          "Edwardstown",
+          "Emerson",
+          "Woodlands Park",
+          "Ascot Park",
+          "Oaklands",
+          "Hove",
+          "Brighton"
+        ],
+        [
+          "Brighton",
+          "Hove",
+          "Oaklands"
+        ],
+        [
+          "Oaklands",
+          "Ascot Park",
+          "Woodlands Park",
+          "Emerson",
+          "Edwardstown",
+          "Clarence Park",
+          "Goodwood",
+          "Keswick",
+          "Mile End",
+          "Adelaide"
+        ],
+        [
+          "Adelaide",
+          "North Adelaide",
+          "Ovingham",
+          "Dudley Park",
+          "Islington"
+        ],
+        [
+          "Islington",
+          "Dudley Park",
+          "Ovingham",
+          "North Adelaide",
+          "Adelaide"
+        ]
+      ],
+      "status": "map-topology candidate; dated passenger services not checked"
+    },
+    {
+      "initials": "CAB",
+      "selected_stops": [
+        "Cheltenham",
+        "Adelaide",
+        "Brighton"
+      ],
+      "legs": [
+        [
+          "Cheltenham",
+          "Woodville",
+          "Kilkenny",
+          "West Croydon",
+          "Croydon",
+          "Bowden",
+          "Adelaide"
+        ],
+        [
+          "Adelaide",
+          "Mile End",
+          "Keswick",
+          "Goodwood",
+          "Clarence Park",
+          "Edwardstown",
+          "Emerson",
+          "Woodlands Park",
+          "Ascot Park",
+          "Oaklands",
+          "Hove",
+          "Brighton"
+        ]
+      ],
+      "status": "map-topology candidate; dated passenger services not checked"
+    }
+  ]
+}
