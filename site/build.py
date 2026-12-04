@@ -101,6 +101,7 @@ def shell_from(template_html, title, description, canonical, article_html):
     h = sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{html.escape(description)}">', h)
     h = sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{ORIGIN}{canonical}">', h)
     h = sub(r'(?s)<article class="research-article">.*</article>', article_html, h)
+    h = h.replace('href="/research/route-theory#main-content"', f'href="{canonical}#main-content"')
     return h
 
 
